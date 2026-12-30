@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # ✨ AGENTIC AI OS
@@ -34,7 +35,7 @@
 
 ---
 
-# 🚀 1. Project Overview
+# 🚀 1. PROJECT OVERVIEW
 
 **Agentic AI OS** is a modular AI-powered platform designed to coordinate intelligent AI agents, automate complex workflows, maintain conversational memory, enforce security policies, and interact with external tools and services.
 
@@ -66,7 +67,7 @@ The application follows a modular architecture with a **React-based frontend, Py
 
 ---
 
-# 🏗️ 2. Phase 01 – Core Modular Components
+# 🏗️ 2. PHASE 01 – CORE MODULAR COMPONENTS
 
 Phase 01 focuses on implementing the five foundational components of the Agentic AI OS platform.
 
@@ -202,7 +203,7 @@ Developed a centralized integration mechanism to connect the AI platform with ex
 
 ---
 
-# 🛠️ 3. Phase 01 – Technologies Used
+# 🛠️ 3. PHASE 01 – TECHNOLOGIES USED
 
 | Category | Technologies |
 |:---|:---|
@@ -219,7 +220,7 @@ Developed a centralized integration mechanism to connect the AI platform with ex
 
 ---
 
-# 🚀 4. Phase 02 – Advanced AI Capabilities
+# 🚀 4. PHASE 02 – ADVANCED AI CAPABILITIES
 
 In Phase 02, I extended the existing platform by implementing four additional components:
 
@@ -357,7 +358,7 @@ Implemented a centralized monitoring framework to provide visibility into the in
 
 ---
 
-# 🛠️ 5. Phase 02 – Technologies Used
+# 🛠️ 5. PHASE 02 – TECHNOLOGIES USED
 
 | Category | Technologies |
 |:---|:---|
@@ -374,7 +375,7 @@ Implemented a centralized monitoring framework to provide visibility into the in
 
 ---
 
-# 🏛️ 6. System Architecture & Implementation
+# 🏛️ 6. SYSTEM ARCHITECTURE & IMPLEMENTATION
 
 The application follows a modular frontend-backend architecture.
 
@@ -399,11 +400,20 @@ SQLite maintains conversation history, workflow execution records, agent activit
 Tavily provides web-search functionality through the registered Web Search Tool.
 
 The nine components communicate through structured backend operations and APIs, allowing the platform to maintain modularity and support future extensions.
-<img src="./UI/Image-%2011.jpeg" alt="Agentic AI OS Project Overview" width="100%"/>
+
+## 🖥️ System Architecture – Visual Representation
+
+<div align="center">
+
+<img src="./UI/Image-%2011.jpeg" alt="Agentic AI OS System Architecture" width="100%"/>
+
+**Figure 11 – Agentic AI OS System Architecture**
+
+</div>
 
 ---
 
-# ⭐ 7. Key Implementation Highlights
+# ⭐ 7. KEY IMPLEMENTATION HIGHLIGHTS
 
 The following functionalities were demonstrated across Phase 01 and Phase 02:
 
@@ -429,7 +439,7 @@ The following functionalities were demonstrated across Phase 01 and Phase 02:
 
 ---
 
-# 🎓 8. Key Skills Gained
+# 🎓 8. KEY SKILLS GAINED
 
 Through the development of Phase 01 and Phase 02, I gained practical experience in:
 
@@ -444,7 +454,7 @@ Through the development of Phase 01 and Phase 02, I gained practical experience 
 
 ---
 
-# 📈 9. Overall Project Outcome
+# 📈 9. OVERALL PROJECT OUTCOME
 
 Agentic AI OS demonstrates the practical implementation of an integrated Agentic AI platform by combining:
 
@@ -466,7 +476,7 @@ The main learning outcome was gaining practical experience in designing, develop
 
 ---
 
-# 📌 10. Project Status
+# 📌 10. PROJECT STATUS
 
 <div align="center">
 
@@ -480,7 +490,7 @@ The main learning outcome was gaining practical experience in designing, develop
 
 ---
 
-# 🏁 11. Conclusion
+# 🏁 11. CONCLUSION
 
 Agentic AI OS represents a practical implementation of a modular Agentic AI platform capable of coordinating intelligent agents, automating workflows, maintaining conversational context, enforcing security policies, integrating external tools, generating autonomous plans, retrieving document-based knowledge, monitoring performance and observing system activities.
 
@@ -490,7 +500,7 @@ The project strengthened my understanding of Agentic AI architecture, Generative
 
 <div align="center">
 
-## ✨ Building Intelligent Systems Through Agentic AI
+## ✨ BUILDING INTELLIGENT SYSTEMS THROUGH AGENTIC AI
 
 **Project Status: Phase 01 and Phase 02 – Nine Modular Components Implemented and Demonstrated.**
 
@@ -500,7 +510,8 @@ The project strengthened my understanding of Agentic AI architecture, Generative
 
 ### 👨‍💻 Kommu Pavan Kumar
 
-B.Tech – Computer Science and Engineering  
+B.Tech – Computer Science and Engineering
+
 Puducherry Technological University, Puducherry
 
 <br/>
