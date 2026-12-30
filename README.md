@@ -48,7 +48,7 @@ Developed a centralized orchestration mechanism to manage and coordinate AI agen
 
 ### User Interface
 
-![Image 02 - Agent Orchestration](UI/Image-02.png)
+![Image 02 - Agent Orchestration](./UI/Image-02.jpeg)
 
 ---
 
@@ -68,7 +68,7 @@ Developed a workflow execution system to automate tasks by dividing them into sm
 
 ### User Interface
 
-![Image 03 - Workflow Engine](UI/Image-03.png)
+![Image 03 - Workflow Engine](./UI/Image-03.jpeg)
 
 ---
 
@@ -88,7 +88,7 @@ Implemented a conversation memory mechanism to maintain user interaction history
 
 ### User Interface
 
-![Image 04 - Memory and Context Layer](UI/Image-04.png)
+![Image 04 - Memory and Context Layer](./UI/Image-04.jpeg)
 
 ---
 
@@ -109,7 +109,7 @@ Developed a governance and security component to evaluate system operations agai
 
 ### User Interface
 
-![Image 05 - Compliance and Audit Engine](UI/Image-05.png)
+![Image 05 - Compliance and Audit Engine](./UI/Image-05.jpeg)
 
 ---
 
@@ -130,7 +130,7 @@ Developed a centralized integration mechanism to connect the AI platform with ex
 
 ### User Interface
 
-![Image 06 - Integration Layer](UI/Image-06.png)
+![Image 06 - Integration Layer](./UI/Image-06.jpeg)
 
 ---
 
@@ -181,7 +181,7 @@ Developed an AI-based planning component that converts high-level user objective
 
 ### User Interface
 
-![Image 07 - Autonomous Planning System](UI/Image-07.png)
+![Image 07 - Autonomous Planning System](./UI/Image-07.jpeg)
 
 ---
 
@@ -205,7 +205,7 @@ Implemented a document-based knowledge management and semantic retrieval system 
 
 ### User Interface
 
-![Image 08 - Knowledge Intelligence Engine](UI/Image-08.png)
+![Image 08 - Knowledge Intelligence Engine](./UI/Image-08.jpeg)
 
 ---
 
@@ -229,7 +229,7 @@ Developed a performance monitoring component to track system resources and backe
 
 ### User Interface
 
-![Image 09 - AI Performance Optimization Engine](UI/Image-09.png)
+![Image 09 - AI Performance Optimization Engine](./UI/Image-09.jpeg)
 
 ---
 
@@ -253,7 +253,7 @@ Implemented a centralized monitoring framework to provide visibility into the in
 
 ### User Interface
 
-![Image 10 - AI Observability Framework](UI/Image-10.png)
+![Image 10 - AI Observability Framework](./UI/Image-10.jpeg)
 
 ---
 
@@ -279,18 +279,23 @@ Implemented a centralized monitoring framework to provide visibility into the in
 The application follows a modular frontend-backend architecture.
 
 ### Frontend Layer
+
 React provides the user interface, dashboards, and component-specific interactions.
 
 ### Backend Layer
+
 Python and FastAPI handle API requests, agent orchestration, workflow execution, memory operations, compliance evaluation, and tool integration.
 
 ### AI Processing Layer
+
 Ollama hosts the Phi-3 Mini language model locally to process user requests and generate responses.
 
 ### Data Storage Layer
+
 SQLite maintains conversation history, workflow execution records, agent activities, and audit information.
 
 ### External Integration Layer
+
 Tavily provides web-search functionality through the registered Web Search Tool.
 
 The nine components communicate through structured backend operations and APIs, allowing the platform to maintain modularity and support future extensions.
@@ -355,9 +360,6 @@ The main learning outcome was gaining practical experience in designing, develop
 | Phase 01 | Five core modular components implemented and demonstrated |
 | Phase 02 | Four additional advanced components implemented |
 | Overall | Nine components integrated into a modular Agentic AI OS prototype |
-
----
-
 
 ---
 
