@@ -24,7 +24,7 @@ The application follows a modular architecture with a **React-based frontend, Py
 
 ## Project UI – Overview
 
-![Project Overview](Agentic-AI-OS/UI/Image-01.jpeg)
+![Project Overview](Agentic-AI-OS/UI/Image- 01.jpeg)
 
 ---
 
