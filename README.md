@@ -399,6 +399,7 @@ SQLite maintains conversation history, workflow execution records, agent activit
 Tavily provides web-search functionality through the registered Web Search Tool.
 
 The nine components communicate through structured backend operations and APIs, allowing the platform to maintain modularity and support future extensions.
+<img src="./UI/Image-%2011.jpeg" alt="Agentic AI OS Project Overview" width="100%"/>
 
 ---
 
