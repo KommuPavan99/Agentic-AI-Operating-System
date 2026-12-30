@@ -405,7 +405,7 @@ The nine components communicate through structured backend operations and APIs, 
 
 <div align="center">
 
-<img src="./UI/Image-%2011.jpeg" alt="Agentic AI OS System Architecture" width="100%"/>
+![Agentic AI OS System Architecture](./UI/Image-%2011.jpeg)
 
 **Figure 11 – Agentic AI OS System Architecture**
 
