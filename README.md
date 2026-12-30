@@ -24,7 +24,7 @@ The application follows a modular architecture with a **React-based frontend, Py
 
 ## Project UI – Overview
 
-![Image 01 - Project Overview](. /UI/Image-01.png)
+![Project Overview](./UI/Image-01.jpeg)
 
 ---
 
